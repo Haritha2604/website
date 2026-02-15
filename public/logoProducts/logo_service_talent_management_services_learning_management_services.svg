@@ -1,0 +1,17 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servlearningmng-1 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <polygon class="servlearningmng-1" points="38.49 13.6 1.77 24.38 38.51 35.16 75.23 24.38 38.49 13.6"></polygon>
+  <path class="servlearningmng-1" d="M14.39,28.08v14.46c0,2.89,11.04,6.3,24.65,6.3s24.65-3.42,24.65-6.3v-14.77"></path>
+  <path class="servlearningmng-1" d="M67.72,63.4c0-6.21,1.43-12.32,3.2-12.32,1.77,0,3.2,6.11,3.2,12.32h-6.41Z"></path>
+  <line class="servlearningmng-1" x1="70.93" y1="25.64" x2="70.93" y2="51.08"></line>
+</svg>

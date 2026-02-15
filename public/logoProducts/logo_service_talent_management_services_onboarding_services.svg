@@ -1,0 +1,24 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servonboarding-1 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <line class="servonboarding-1" x1="8.28" y1="45.79" x2="1.71" y2="42.36"></line>
+  <path class="servonboarding-1" d="M46.69,58.17l-1.1,1.91c-1.32,2.3-4.26,3.08-6.55,1.76l-3.41-1.89"></path>
+  <path class="servonboarding-1" d="M42.97,56.02l2.52,1.08c2.3,1.32,5.23,.54,6.55-1.76l1.1-1.91"></path>
+  <path class="servonboarding-1" d="M60.46,49.58l-1.1,1.91c-1.32,2.3-4.26,3.08-6.55,1.76l-7.84-4.03"></path>
+  <circle class="servonboarding-1" cx="11.7" cy="47.04" r="3.64"></circle>
+  <circle class="servonboarding-1" cx="25.81" cy="54.32" r="4.08"></circle>
+  <circle class="servonboarding-1" cx="18.58" cy="50.56" r="4.08"></circle>
+  <circle class="servonboarding-1" cx="32.68" cy="57.82" r="3.64"></circle>
+  <path class="servonboarding-1" d="M7.04,18.68l5.96,3.08c1.01,.15,2.04-.07,2.91-.62l8.85-4.45c2.17-1.37,8.12-2.17,11.16-.05"></path>
+  <line class="servonboarding-1" x1="67.29" y1="45.01" x2="75.29" y2="40.92"></line>
+  <path class="servonboarding-1" d="M46.99,42.36l13.11,7.04c2.3,1.32,5.23,.54,6.55-1.76h0c1.31-2.26,.53-5.16-1.73-6.46l-25.64-14.81c-1.17-.69-2.63-.67-3.79,.04l-9.7,7.5c-1.55,1.2-3.71,1.25-5.31,.11h0c-2.41-1.71-2.52-5.25-.22-7.11l7.26-6.36c.53-.46,1.12-.83,1.77-1.1l10.16-4.28c2.01-.84,4.27-.86,6.28-.04l14.74,6.01c.86,.54,1.89,.76,2.91,.62l7.6-4.2"></path>
+</svg>

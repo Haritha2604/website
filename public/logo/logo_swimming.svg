@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="78" viewBox="0 0 84 78">
+  <defs>
+    <style>
+      .swimming {
+        fill: none;
+        stroke: #e8580d;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 2.5px;
+      }
+    </style>
+  </defs>
+  <g id="swimmingId" data-name="Layer 1">
+    <g>
+      <circle class="swimming" cx="62.95" cy="39.5" r="6.27"></circle>
+      <path class="swimming" d="M5.87,53.39s9-4.06,17.66-4.06S49,55.41,57.71,55.41,78.13,51,78.13,51"></path>
+      <path class="swimming" d="M26.63,49.53,41,42.17,34.14,31.69,22,37.77a4,4,0,0,1-3.54-7.11L33.77,23a4,4,0,0,1,5.1,1.4l20.06,31"></path>
+    </g>
+  </g>
+</svg>

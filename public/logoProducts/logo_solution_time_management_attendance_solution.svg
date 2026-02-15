@@ -1,0 +1,19 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .timeattencesols-1 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="timeattencesols-1" d="M42.96,15.47c.07,6.96-5.51,12.66-12.47,12.73-6.96,.07-12.66-5.51-12.73-12.47S23.28,3.08,30.24,3c.05,0,.09,0,.14,0,6.92-.03,12.55,5.55,12.59,12.47h0Zm6.6,23.34c-2.48-2.45-5.89-3.97-9.65-3.96H20.83c-7.52-.01-13.64,6.05-13.7,13.57v17.86m11.25-15.56l-.39,15.61"></path>
+    <line class="timeattencesols-1" x1="43.57" y1="73.91" x2="1.62" y2="73.91"></line>
+  </g>
+  <circle class="timeattencesols-1" cx="60.31" cy="58.93" r="15.06"></circle>
+  <polyline class="timeattencesols-1" points="54.41 58.22 59.23 64.09 68.12 53.77"></polyline>
+</svg>

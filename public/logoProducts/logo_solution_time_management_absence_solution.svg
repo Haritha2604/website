@@ -1,0 +1,27 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .abasencmngsol-1 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g>
+    <g>
+      <path class="abasencmngsol-1" d="M74.43,31.18c-4.81-13.67-17.82-23.47-33.13-23.47S12.98,17.52,8.17,31.18H74.43Z"></path>
+      <path class="abasencmngsol-1" d="M56.18,31.18c-2.16-13.67-8-23.47-14.88-23.47s-12.72,9.8-14.88,23.47h29.76Z"></path>
+      <line class="abasencmngsol-1" x1="41.3" y1="31.18" x2="41.3" y2="58.7"></line>
+      <line class="abasencmngsol-1" x1="41.3" y1="7.72" x2="41.3" y2="1.86"></line>
+    </g>
+    <g>
+      <path class="abasencmngsol-1" d="M71.88,58.7c1.27,0,2.3,1.03,2.3,2.3v2.14c0,1.27-1.03,2.3-2.3,2.3H20.17c-1.55,0-3.04-.62-4.13-1.71L3.24,50.92c-.9-.9-.9-2.35,0-3.25l1.51-1.51c.9-.9,2.35-.9,3.25,0l10.82,10.82c1.1,1.1,2.58,1.71,4.13,1.71h48.93Z"></path>
+      <line class="abasencmngsol-1" x1="19.67" y1="65.43" x2="16.09" y2="75.14"></line>
+      <line class="abasencmngsol-1" x1="65.22" y1="65.43" x2="68.8" y2="75.14"></line>
+    </g>
+  </g>
+  <line class="abasencmngsol-1" x1="41.3" y1="65.43" x2="41.3" y2="75.14"></line>
+</svg>

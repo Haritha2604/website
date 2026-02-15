@@ -1,0 +1,31 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .hrmasterdata-1 {
+        stroke-width: 2.7px;
+      }
+
+      .hrmasterdata-1, .hrmasterdata-2 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .hrmasterdata-2 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g>
+    <line class="hrmasterdata-2" x1="1.47" y1="48.14" x2="75.41" y2="48.14"></line>
+    <line class="hrmasterdata-2" x1="34.49" y1="53.66" x2="42.38" y2="53.66"></line>
+    <rect class="hrmasterdata-1" x="11.12" y="14.64" width="13.37" height="8.72"></rect>
+    <rect class="hrmasterdata-1" x="31.89" y="14.64" width="13.37" height="8.72"></rect>
+    <rect class="hrmasterdata-1" x="52.66" y="14.64" width="13.1" height="24.95"></rect>
+    <rect class="hrmasterdata-2" x="1.47" y="6.09" width="73.94" height="53.1" rx="3.23" ry="3.23"></rect>
+    <polygon class="hrmasterdata-2" points="20.68 70.79 56.2 70.79 45.65 63.9 45.65 59.19 31.23 59.19 31.23 63.9 20.68 70.79"></polygon>
+  </g>
+  <line class="hrmasterdata-1" x1="11.12" y1="32.64" x2="45.26" y2="32.64"></line>
+  <line class="hrmasterdata-1" x1="11.12" y1="39.59" x2="45.26" y2="39.59"></line>
+</svg>

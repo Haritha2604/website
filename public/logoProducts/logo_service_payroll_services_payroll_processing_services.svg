@@ -1,0 +1,36 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servpayrolprose-1 {
+        stroke-width: 2.5px;
+      }
+
+      .servpayrolprose-1, .servpayrolprose-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .servpayrolprose-2 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="servpayrolprose-2" d="M13.95,75.5H63.09c1.37,0,2.48-1.19,2.48-2.66h0V4.19c0-1.47-1.11-2.66-2.48-2.66H25.68l-14.26,15.29v56c-.01,1.47,1.09,2.67,2.46,2.68,.02,0,.04,0,.07,0Z"></path>
+      <path class="servpayrolprose-2" d="M25.68,1.5V13.42c0,1.88-1.42,3.4-3.17,3.4H11.42"></path>
+    </g>
+  </g>
+  <g>
+    <polyline class="servpayrolprose-1" points="38.39 20.81 38.39 48.37 31.16 48.37 45.62 48.37"></polyline>
+    <path class="servpayrolprose-1" d="M23.35,25.43c-.66,1.47-1.33,2.95-1.99,4.42-1.07,2.36-2.69,4.93-3.19,7.47-.06,.31-.1,.61-.11,.91-.13,2.98,2.29,5.79,5.34,5.81,3.03,.01,5.73-2.87,5.24-5.91-.61-3.76-5.28-12.7-5.28-12.7Z"></path>
+    <path class="servpayrolprose-1" d="M53.6,25.43l-1.99,4.42c-1.07,2.36-2.69,4.93-3.19,7.47-.06,.31-.1,.61-.11,.91-.13,2.98,2.29,5.79,5.34,5.81,3.03,.01,5.73-2.87,5.24-5.91-.61-3.76-5.28-12.7-5.28-12.7Z"></path>
+    <polyline class="servpayrolprose-1" points="22.64 38.34 28.7 38.34 18.06 38.34"></polyline>
+    <polyline class="servpayrolprose-1" points="52.88 38.34 58.94 38.34 48.31 38.34"></polyline>
+    <line class="servpayrolprose-1" x1="23.35" y1="25.43" x2="53.6" y2="25.43"></line>
+  </g>
+  <line class="servpayrolprose-1" x1="21.02" y1="58.81" x2="55.98" y2="58.81"></line>
+  <line class="servpayrolprose-1" x1="21.13" y1="65.96" x2="56.09" y2="65.96"></line>
+</svg>

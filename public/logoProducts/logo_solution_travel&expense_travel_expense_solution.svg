@@ -1,0 +1,38 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .travelexpenssol-1 {
+        stroke-miterlimit: 10;
+      }
+
+      .travelexpenssol-1, .travelexpenssol-2 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+
+      .travelexpenssol-2 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="travelexpenssol-1" x="1.54" y="20.45" width="73.91" height="49.46" rx="2.05" ry="2.05"></rect>
+    <path class="travelexpenssol-1" d="M26.92,15.49v-5.93c0-1.36,1.09-2.46,2.45-2.47h0s18.26,0,18.26,0c1.36,0,2.45,1.11,2.45,2.47h0v5.93"></path>
+    <g>
+      <g>
+        <line class="travelexpenssol-1" x1="54.38" y1="42.36" x2="39.75" y2="42.36"></line>
+        <line class="travelexpenssol-1" x1="52.4" y1="47.77" x2="37.77" y2="47.77"></line>
+      </g>
+      <path class="travelexpenssol-1" d="M57.68,52.02c-2.44,3.35-7.14,4.09-10.49,1.65-.63-.46-1.19-1.01-1.65-1.65-3.36-4.4-3.36-10.5,0-14.9,2.44-3.35,7.14-4.09,10.49-1.65,.63,.46,1.19,1.01,1.65,1.65"></path>
+    </g>
+    <g>
+      <g>
+        <line class="travelexpenssol-2" x1="29.36" y1="42.36" x2="14.73" y2="42.36"></line>
+        <line class="travelexpenssol-2" x1="27.38" y1="47.77" x2="12.74" y2="47.77"></line>
+      </g>
+      <path class="travelexpenssol-2" d="M32.66,52.02c-1.45,1.9-3.68,3.03-6.07,3.09-2.39-.05-4.63-1.19-6.08-3.09-3.35-4.4-3.35-10.5,0-14.9,1.45-1.9,3.69-3.04,6.08-3.09,2.39,.05,4.62,1.19,6.07,3.09"></path>
+    </g>
+  </g>
+</svg>

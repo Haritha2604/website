@@ -1,0 +1,35 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servadmservi-1 {
+        stroke-width: 2.5px;
+      }
+
+      .servadmservi-1, .servadmservi-2, .servadmservi-3 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .servadmservi-2 {
+        stroke-width: 2.7px;
+      }
+
+      .servadmservi-3 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g>
+    <line class="servadmservi-3" x1="1.53" y1="51.7" x2="75.47" y2="51.7"></line>
+    <line class="servadmservi-1" x1="34.55" y1="57.23" x2="42.44" y2="57.23"></line>
+    <rect class="servadmservi-2" x="11.18" y="18.21" width="13.37" height="8.72"></rect>
+    <rect class="servadmservi-2" x="31.95" y="18.21" width="13.37" height="8.72"></rect>
+    <rect class="servadmservi-2" x="52.72" y="18.21" width="13.1" height="24.95"></rect>
+    <rect class="servadmservi-3" x="1.53" y="9.66" width="73.94" height="53.1" rx="3.23" ry="3.23"></rect>
+    <polygon class="servadmservi-3" points="20.74 74.36 56.26 74.36 45.71 67.46 45.71 62.76 31.29 62.76 31.29 67.46 20.74 74.36"></polygon>
+  </g>
+  <line class="servadmservi-2" x1="11.24" y1="36.21" x2="45.39" y2="36.21"></line>
+  <line class="servadmservi-2" x1="11.24" y1="43.15" x2="45.39" y2="43.15"></line>
+</svg>

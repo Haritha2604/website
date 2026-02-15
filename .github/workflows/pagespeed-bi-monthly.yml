@@ -1,0 +1,73 @@
+name: PageSpeed Insights (Bi-monthly)
+
+on:
+    schedule:
+        - cron: '0 3 9,23 * *'
+    workflow_dispatch:
+        inputs:
+            max_urls_total:
+                description: 'Override MAX_URLS_TOTAL'
+                required: false
+                type: string
+            max_urls_per_domain:
+                description: 'Override MAX_URLS_PER_DOMAIN'
+                required: false
+                type: string
+            force:
+                description: 'Force re-run of all URLs for the period'
+                required: false
+                type: boolean
+                default: false
+
+permissions:
+    contents: write
+
+jobs:
+    run-pagespeed:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v4
+              with:
+                  fetch-depth: 0
+
+            - name: Setup Python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: '3.11'
+
+            - name: Install dependencies
+              run: pip install -r automation-scripts/requirements.txt
+
+            - name: Run PageSpeed
+              env:
+                  PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
+                  MAX_URLS_TOTAL: ${{ inputs.max_urls_total }}
+                  MAX_URLS_PER_DOMAIN: ${{ inputs.max_urls_per_domain }}
+                  WRITE_RESULTS: 'false'
+              run: |
+                  ARGS=()
+                  if [ -n "${MAX_URLS_TOTAL}" ]; then
+                    ARGS+=(--max-urls-total "${MAX_URLS_TOTAL}")
+                  fi
+                  if [ -n "${MAX_URLS_PER_DOMAIN}" ]; then
+                    ARGS+=(--max-urls-per-domain "${MAX_URLS_PER_DOMAIN}")
+                  fi
+                  if [ "${{ inputs.force }}" = "true" ]; then
+                    ARGS+=(--force)
+                  fi
+                  python automation-scripts/run_pagespeed.py "${ARGS[@]}"
+
+            - name: Commit dashboard summary
+              run: |
+                  git pull --rebase --autostash
+                  if [ -n "$(git status --porcelain public/performance-reports.json)" ] || [ -n "$(git status --porcelain automation-scripts/manifest)" ]; then
+                    git config user.name "zalaris-bot"
+                    git config user.email "zalaris-bot@users.noreply.github.com"
+                    git add public/performance-reports.json automation-scripts/manifest
+                    git commit -m "chore(pagespeed): dashboard summary $(date -u +%F)"
+                    git pull --rebase --autostash
+                    git push
+                  else
+                    echo "No dashboard summary to commit."
+                  fi

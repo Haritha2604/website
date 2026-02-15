@@ -1,0 +1,18 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .creditintg-1 {
+        fill: none;
+        stroke: #27b0e5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <rect class="creditintg-1" x="1.6" y="14.14" width="73.81" height="47.31" rx="3.59" ry="3.59"></rect>
+  <line class="creditintg-1" x1="3.25" y1="30.27" x2="75.4" y2="30.27"></line>
+  <line class="creditintg-1" x1="3.25" y1="21.41" x2="75.4" y2="21.41"></line>
+  <line class="creditintg-1" x1="8.41" y1="54.48" x2="27.75" y2="54.48"></line>
+  <rect class="creditintg-1" x="57.3" y="43.63" width="11.21" height="11.21" rx="1.32" ry="1.32"></rect>
+</svg>

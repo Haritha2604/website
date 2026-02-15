@@ -1,0 +1,29 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .eforms-1 {
+        fill: none;
+        stroke: #27b0e5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g>
+    <line class="eforms-1" x1="29.15" y1="18.09" x2="51.02" y2="18.09"></line>
+    <line class="eforms-1" x1="15.57" y1="18.09" x2="22.33" y2="18.09"></line>
+    <line class="eforms-1" x1="29.15" y1="31.87" x2="51.02" y2="31.87"></line>
+    <line class="eforms-1" x1="15.57" y1="31.87" x2="22.33" y2="31.87"></line>
+    <line class="eforms-1" x1="29.15" y1="45.65" x2="37.79" y2="45.65"></line>
+    <line class="eforms-1" x1="15.57" y1="45.65" x2="22.33" y2="45.65"></line>
+    <line class="eforms-1" x1="29.15" y1="60.12" x2="31.46" y2="60.12"></line>
+    <line class="eforms-1" x1="15.57" y1="60.12" x2="22.33" y2="60.12"></line>
+    <path class="eforms-1" d="M38.58,75.34H8.95c-1.56,0-2.83-1.27-2.83-2.83V4.49c0-1.56,1.27-2.83,2.83-2.83H59.36c1.56,0,2.83,1.27,2.83,2.83V36.61"></path>
+  </g>
+  <circle class="eforms-1" cx="55.66" cy="60.12" r="15.22"></circle>
+  <g>
+    <line class="eforms-1" x1="55.66" y1="54.52" x2="55.66" y2="65.71"></line>
+    <line class="eforms-1" x1="61.26" y1="60.12" x2="50.06" y2="60.12"></line>
+  </g>
+</svg>

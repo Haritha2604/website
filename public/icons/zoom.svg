@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 23 23">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #d7ebfb;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #0063db;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <circle class="cls-1" cx="11.5" cy="11.5" r="11.5"/>
+    <g>
+      <circle class="cls-2" cx="11.04" cy="10.85" r="4.29"/>
+      <line class="cls-2" x1="14.07" y1="13.89" x2="16.59" y2="16.41"/>
+      <line class="cls-2" x1="11.04" y1="9.47" x2="11.04" y2="12.46"/>
+      <line class="cls-2" x1="12.53" y1="10.96" x2="9.54" y2="10.96"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Button Component > matches snapshot 1`] = `
+<DocumentFragment>
+  <button
+    class="group hover:text-darkest_blue w-fit text-left bg-orange hover:bg-orange_200 rounded-3xl py-[12px] px-[28px] bg-orange_200"
+  >
+    <span
+      class="text-dark_blue text-white"
+    >
+      Click Me
+    </span>
+    <div
+      class="inline-block ml-[6px]"
+    >
+      <svg
+        class="inline-block transition-transform duration-300 ease group-hover:translate-x-2 undefined"
+        color=""
+        data-testid="arrow-icon"
+        fill="none"
+        height="11"
+        viewBox="0 0 22 11"
+        width="22"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M14.4593 1L20 5.4M20 5.4L14.4593 9.8M20 5.4L1 5.4"
+          stroke="#fff"
+          strokeLinecap="round"
+          strokeWidth="2"
+        />
+      </svg>
+    </div>
+  </button>
+</DocumentFragment>
+`;

@@ -1,0 +1,29 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .compenssationplanning-1 {
+        stroke-miterlimit: 10;
+      }
+
+      .compenssationplanning-1, .compenssationplanning-2 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+
+      .compenssationplanning-2 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <path class="compenssationplanning-1" d="M59.4,75.49H18.65c-6.45,0-11.72-5.27-11.72-11.72v-9.33c0-17.43,14.13-41.02,31.57-41.02h0c17.43,0,31.57,23.58,31.57,41.02v10.38c0,5.89-4.78,10.67-10.67,10.67Z"></path>
+  <g>
+    <g>
+      <line class="compenssationplanning-1" x1="43.95" y1="43.34" x2="23.43" y2="43.34"></line>
+      <line class="compenssationplanning-1" x1="41.17" y1="51.99" x2="20.64" y2="51.99"></line>
+    </g>
+    <path class="compenssationplanning-1" d="M46.67,59.38c-1.86,1.54-4.2,2.4-6.61,2.41-3.34-.07-6.48-1.65-8.51-4.3-2.34-2.96-3.58-6.63-3.53-10.39-.05-3.76,1.19-7.43,3.53-10.38,2.04-2.65,5.17-4.24,8.51-4.3,2.38,.02,4.69,.84,6.54,2.34"></path>
+  </g>
+  <polygon class="compenssationplanning-2" points="38.5 13.43 28.15 1.51 48.85 1.51 38.5 13.43"></polygon>
+</svg>

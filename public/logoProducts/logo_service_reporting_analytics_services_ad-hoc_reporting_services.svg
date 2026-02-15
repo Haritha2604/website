@@ -1,0 +1,35 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .adhocrepserv-1 {
+        stroke-miterlimit: 10;
+      }
+
+      .adhocrepserv-1,
+      .adhocrepserv-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+
+      .adhocrepserv-2 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <line class="adhocrepserv-1" x1="17" y1="56.82" x2="50" y2="56.82"></line>
+      <line class="adhocrepserv-1" x1="17" y1="48.37" x2="50" y2="48.37"></line>
+      <line class="adhocrepserv-1" x1="17" y1="39.92" x2="50" y2="39.92"></line>
+      <g>
+        <line class="adhocrepserv-1" x1="22.32" y1="28.47" x2="44.67" y2="28.47"></line>
+        <polyline class="adhocrepserv-2" points="22.32 24.08 26.79 22.11 31.26 23.27 35.73 19.29 40.2 21.74 44.67 15.22"></polyline>
+        <line class="adhocrepserv-1" x1="22.32" y1="13.88" x2="22.32" y2="28.47"></line>
+      </g>
+      <rect class="adhocrepserv-2" x="8.5" y="1.5" width="51.41" height="66.31"></rect>
+      <polyline class="adhocrepserv-2" points="59.9 9.19 68.5 9.19 68.5 75.5 15.73 75.5 15.73 67.8"></polyline>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <path d="m72.21,10.21H4.79c-2.19,0-3.96,1.78-3.96,3.96v48.64c0,2.19,1.78,3.96,3.96,3.96h67.42c2.19,0,3.96-1.78,3.96-3.96V14.18c0-2.19-1.78-3.96-3.96-3.96Zm.95,52.61c0,.52-.43.95-.95.95H4.79c-.52,0-.95-.43-.95-.95V14.18c0-.52.43-.95.95-.95h67.42c.52,0,.95.43.95.95v48.64Z" style="fill: #22aae2;"></path>
+  <g>
+    <g>
+      <line x1="62.71" y1="37.05" x2="46.83" y2="37.05" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.94px;"></line>
+      <line x1="60.56" y1="42.46" x2="44.69" y2="42.46" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.94px;"></line>
+    </g>
+    <path d="m64.82,48.05c-1.44,1.19-3.25,1.85-5.12,1.87-2.59-.05-5.01-1.28-6.59-3.33-1.81-2.29-2.77-5.13-2.73-8.04-.04-2.91.92-5.75,2.73-8.03,1.57-2.05,4-3.28,6.59-3.33,1.84.01,3.63.65,5.06,1.81" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.94px;"></path>
+  </g>
+  <g>
+    <polygon points="23.11 40.69 23.11 40.69 23.11 40.69 23.11 40.69" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.92px;"></polygon>
+    <polygon points="23.11 40.69 23.11 40.69 23.11 40.69 23.11 40.69" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.92px;"></polygon>
+    <path d="m36.33,27.47c-2.18-2.18-5.19-3.53-8.51-3.53v12.04h12.04c0-3.33-1.35-6.34-3.53-8.51Z" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.92px;"></path>
+    <path d="m23.11,28.64c-3.33,0-6.34,1.35-8.51,3.53l8.51,8.51v-12.04Z" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.92px;"></path>
+    <path d="m23.11,40.69h0s0,0,0,0l-8.51-8.51c-2.18,2.18-3.53,5.19-3.53,8.51s1.35,6.34,3.53,8.51c2.18,2.18,5.19,3.53,8.51,3.53s6.34-1.35,8.51-3.53c2.18-2.18,3.53-5.19,3.53-8.51h-12.04Z" style="fill: none; stroke: #24b0e6; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.92px;"></path>
+  </g>
+</svg>

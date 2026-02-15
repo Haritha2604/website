@@ -1,0 +1,43 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servlongtime-1 {
+        stroke-miterlimit: 10;
+      }
+
+      .servlongtime-1, .servlongtime-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+
+      .servlongtime-2 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <path class="servlongtime-2" d="M57.46,71.05s6.63-7.57,4.96-15.03c0,0,10.2,3.28,13.14-1.13v9.15s0,7.01,0,7.01h-19.2l6.07-2.98,12.73-11.26"></path>
+  <g>
+    <line class="servlongtime-1" x1="12.04" y1="41.04" x2="17.37" y2="41.04"></line>
+    <line class="servlongtime-1" x1="12.04" y1="30.47" x2="17.37" y2="30.47"></line>
+    <line class="servlongtime-1" x1="27.9" y1="30.47" x2="33.23" y2="30.47"></line>
+    <line class="servlongtime-1" x1="12.04" y1="51.62" x2="17.37" y2="51.62"></line>
+    <line class="servlongtime-1" x1="12.04" y1="62.19" x2="17.37" y2="62.19"></line>
+    <line class="servlongtime-1" x1="27.9" y1="41.04" x2="33.23" y2="41.04"></line>
+    <line class="servlongtime-1" x1="43.77" y1="41.04" x2="49.1" y2="41.04"></line>
+    <line class="servlongtime-1" x1="27.9" y1="51.62" x2="33.23" y2="51.62"></line>
+    <line class="servlongtime-1" x1="43.77" y1="30.47" x2="49.1" y2="30.47"></line>
+    <line class="servlongtime-1" x1="43.77" y1="51.62" x2="49.1" y2="51.62"></line>
+    <line class="servlongtime-1" x1="43.77" y1="62.19" x2="49.1" y2="62.19"></line>
+    <line class="servlongtime-1" x1="27.9" y1="62.19" x2="33.23" y2="62.19"></line>
+    <line class="servlongtime-1" x1="59.63" y1="41.04" x2="64.96" y2="41.04"></line>
+    <line class="servlongtime-1" x1="59.63" y1="30.47" x2="64.96" y2="30.47"></line>
+    <g>
+      <rect class="servlongtime-2" x="1.44" y="9.48" width="74.12" height="61.56"></rect>
+      <line class="servlongtime-1" x1="1.44" y1="20.77" x2="75.56" y2="20.77"></line>
+      <line class="servlongtime-1" x1="14.7" y1="5.95" x2="14.7" y2="13.02"></line>
+      <line class="servlongtime-1" x1="62.3" y1="5.95" x2="62.3" y2="13.02"></line>
+    </g>
+  </g>
+</svg>

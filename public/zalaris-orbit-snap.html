@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zalaris Orbit – Single SVG Version</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              dark_blue: '#004F9E',
+              light_blue: '#18B2E8',
+              light_blue_2: '#005BAA',
+              orange: '#E9580C',
+              darkest_blue: '#17245F',
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background: #004f9e;
+        color: white;
+        overflow: hidden;
+        font-family: system-ui, sans-serif;
+      }
+      #snap-container {
+        height: 100vh;
+        overflow-y: scroll;
+        scroll-snap-type: y mandatory;
+      }
+      .snap-section {
+        height: 100vh;
+        scroll-snap-align: start;
+        display: grid;
+        grid-template-columns: 1fr 500px 1fr;
+        align-items: center;
+        padding: 0 2rem;
+        position: relative;
+      }
+      @media (max-width: 1400px) {
+        .snap-section {
+          grid-template-columns: 1fr 440px 1fr;
+        }
+      }
+      @media (max-width: 1100px) {
+        .snap-section {
+          grid-template-columns: 1fr 380px 1fr;
+          padding: 0 1rem;
+        }
+      }
+
+      .text-content {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+      }
+      .text-content.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .left-col {
+        text-align: right;
+        justify-self: end;
+        max-width: 420px;
+      }
+      .right-col {
+        text-align: left;
+        justify-self: start;
+        max-width: 420px;
+      }
+
+      /* Fixed single orbit in the center of the viewport */
+      #fixed-orbit {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <div id="snap-container">
+      <!-- Title -->
+      <section class="flex items-center justify-center">
+        <h1 class="md:text-6xl max-w-5xl text-center text-4xl font-bold leading-tight">
+          What sets <span class="text-light_blue">Zalaris</span> apart from<br />
+          traditional HR technology and service providers?
+        </h1>
+      </section>
+
+      <!-- Content sections – no SVG inside them -->
+      <section class="snap-section" data-step="0">
+        <div class="left-col text-content" data-step="0">
+          <p class="text-3xl font-bold text-light_blue">01</p>
+          <h3 class="mt-3 text-4xl font-bold">Zalaris Care</h3>
+          <p class="mt-6 text-lg leading-relaxed">
+            Continuous support services keep your HR systems running smoothly.<br />
+            From helpdesk support to system enhancements, we ensure operational excellence.
+          </p>
+        </div>
+        <div></div>
+        <!-- center placeholder -->
+        <div class="right-col text-content" data-step="0">
+          <p class="text-3xl font-bold text-light_blue">02</p>
+          <h3 class="mt-3 text-4xl font-bold">Single point of accountability</h3>
+          <p class="mt-6 text-lg leading-relaxed">
+            One contract, one relationship, one team responsible for technology implementation
+            through daily operations across your entire HR infrastructure.
+          </p>
+        </div>
+      </section>
+
+      <section class="snap-section" data-step="1">
+        <div class="left-col text-content" data-step="1">
+          <p class="text-3xl font-bold text-light_blue">03</p>
+          <h3 class="mt-3 text-4xl font-bold">Beyond outsourcing providers</h3>
+          <p class="mt-6 text-lg leading-relaxed">
+            Traditional BPO firms offer services but depend on technology partners for system
+            implementation, creating integration complexity.
+          </p>
+        </div>
+        <div></div>
+        <div class="right-col text-content" data-step="1">
+          <p class="text-3xl font-bold text-light_blue">04</p>
+          <h3 class="mt-3 text-4xl font-bold">Beyond implementation partnerships</h3>
+          <p class="mt-6 text-lg leading-relaxed">
+            Implementation specialists excel at deployment but lack operational service capability.
+            Zalaris delivers both through integrated partnership.
+          </p>
+        </div>
+      </section>
+
+      <section class="snap-section" data-step="2">
+        <div></div>
+        <div></div>
+        <div class="right-col text-content space-y-16" data-step="2">
+          <div>
+            <p class="text-3xl font-bold text-light_blue">05</p>
+            <h3 class="mt-3 text-4xl font-bold">Technology agnostic approach</h3>
+            <p class="mt-6 text-lg leading-relaxed">
+              We implement and support leading HR platforms including SAP, Oracle, Workday and
+              Cornerstone, selecting the right technology for your business needs.
+            </p>
+          </div>
+          <div>
+            <p class="text-3xl font-bold text-light_blue">06</p>
+            <h3 class="mt-3 text-4xl font-bold">European market specialisation</h3>
+            <p class="mt-6 text-lg leading-relaxed">
+              Local expertise across twenty European markets with centralised governance,
+              standardised processes and cost-effective delivery models.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ONLY ONE SVG – fixed in the center of the screen -->
+    <div id="fixed-orbit">
+      <svg
+        width="500"
+        height="500"
+        viewBox="0 0 383 380"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle cx="192.5" cy="190" r="188.976" stroke="#005BAA" stroke-width="2.05" />
+        <circle
+          opacity="0.4"
+          cx="201"
+          cy="190.5"
+          r="149.191"
+          stroke="#18B2E8"
+          stroke-width="1.62"
+        />
+        <circle
+          opacity="0.2"
+          cx="192.5"
+          cy="190"
+          r="109.407"
+          stroke="#18B2E8"
+          stroke-width="1.19"
+        />
+        <circle opacity="0.2" cx="192.5" cy="190" r="64.6496" stroke="#18B2E8" stroke-width="0.7" />
+        <circle
+          opacity="0.2"
+          cx="192.5"
+          cy="190"
+          r="29.8383"
+          stroke="#18B2E8"
+          stroke-width="0.32"
+        />
+        <rect
+          id="moving-dot"
+          x="338"
+          y="79.5"
+          width="21"
+          height="21"
+          rx="10.5"
+          fill="#E9580C"
+          stroke="#17245F"
+          stroke-width="5"
+        />
+      </svg>
+    </div>
+
+    <script>
+      const dot = document.getElementById('moving-dot')
+      const radius = 149.191
+      const cx = 201
+      const cy = 190.5
+      const angles = [45, 165, 285] // step 0 → 1 → 2
+      let currentStep = -1
+
+      function moveDot(angleDeg) {
+        const rad = (angleDeg - 90) * (Math.PI / 180)
+        const x = cx + radius * Math.cos(rad) - 10.5
+        const y = cy + radius * Math.sin(rad) - 10.5
+        dot.setAttribute('x', x)
+        dot.setAttribute('y', y)
+      }
+
+      function activateStep(step) {
+        if (step === currentStep) return
+
+        document.querySelectorAll('.text-content').forEach((el) => el.classList.remove('active'))
+        document
+          .querySelectorAll(`.text-content[data-step="${step}"]`)
+          .forEach((el) => el.classList.add('active'))
+
+        const target = angles[step]
+        const start = currentStep >= 0 ? angles[currentStep] : angles[0]
+        const duration = 900
+        const startTime = performance.now()
+
+        function anim(t) {
+          const prog = Math.min((t - startTime) / duration, 1)
+          const ease = prog < 0.5 ? 2 * prog * prog : 1 - Math.pow(-2 * prog + 2, 2) / 2
+          moveDot(start + (target - start) * ease)
+          if (prog < 1) requestAnimationFrame(anim)
+        }
+        requestAnimationFrame(anim)
+
+        currentStep = step
+      }
+
+      document.getElementById('snap-container').addEventListener('scroll', () => {
+        const step =
+          Math.round(document.getElementById('snap-container').scrollTop / innerHeight) - 1
+        if (step >= 0 && step <= 2) activateStep(step)
+      })
+
+      window.addEventListener('load', () => setTimeout(() => activateStep(0), 400))
+    </script>
+  </body>
+</html>

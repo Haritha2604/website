@@ -1,0 +1,628 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your custom styles below */
+
+/* Your other styles below */
+@layer base {
+  * {
+    @apply m-0 p-0;
+    box-sizing: border-box;
+    font-family: 'proxima_nova_regular';
+    @apply text-main_text;
+  }
+}
+
+@layer components {
+  .submenuContainer {
+    @apply absolute left-[510px] top-[90px] z-10 flex w-full gap-[32px] border-[1px] bg-white px-[43px] py-[41px] shadow-sm;
+  }
+}
+
+.title {
+  font-family: 'proxima_nova_regular';
+  font-style: normal;
+  font-size: 48px;
+  line-height: 58px;
+  font-weight: 600;
+}
+
+@layer utilities {
+  .menuTitle {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 17px;
+    line-height: 23.4px;
+    letter-spacing: 0.18px;
+  }
+
+  .title_medium_bold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .title_medium_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .title_small_bold {
+    font-family: 'proxima_nova_bold';
+    font-style: normal;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 32px;
+  }
+
+  .title_small_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .title_small_semibold_investor {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 32px;
+  }
+
+  .title_small_regular_investor {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 32px;
+  }
+
+  .title_small_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .title_small_plus_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 32px;
+    line-height: 38px;
+  }
+
+  .title_smallest_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .title_tiny_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 12px;
+    line-height: 14.52px;
+  }
+
+  .main_text_big_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 28px;
+  }
+
+  .main_text_big_medium {
+    font-family: 'proxima_nova_medium';
+    font-style: normal;
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .main_text_big_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .main_text_medium {
+    font-family: 'proxima_nova_medium';
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 22px;
+  }
+
+  .main_text_medium_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 18px;
+    line-height: 23.4px;
+  }
+
+  .main_text_title_small_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 18px;
+    line-height: 23.4px;
+  }
+
+  .main_text_small_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .main_text_small_regular-mobile {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 16px;
+  }
+
+  .main_text_small_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 14px;
+  }
+
+  .footer_title_big {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 20px;
+  }
+  .blog-left-cont .footer_title_big {
+    font-size: 16px;
+  }
+  .blog-left-cont table td {
+    font-size: 14px;
+  }
+  .ingress {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 26px;
+    line-height: 36px;
+  }
+
+  .button_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 16px;
+  }
+
+  .button_medium {
+    font-family: 'proxima_nova_medium';
+    font-style: normal;
+    font-size: 16px;
+  }
+
+  .button_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 16px;
+  }
+
+  .text-menuItemGroupBar {
+    font-family: 'proxima_nova_regular';
+    font-size: 13px;
+    font-style: normal;
+  }
+  /* used in product overview */
+  .text_overview_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 30px;
+    line-height: 34px;
+    letter-spacing: 0.6px;
+  }
+  /* used in product over view */
+  .text_overview_number_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-size: 64px;
+    line-height: 34px;
+    letter-spacing: 1.28px;
+  }
+
+  .body_1_regular {
+    font-family: 'proxima_nova_regular';
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .body_2_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-size: 22px;
+    line-height: 28px;
+  }
+  /* Tablet styles 480px > */
+
+  .tab_title_bold {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 600;
+  }
+
+  .tab_title_medium_bold {
+    font-family: 'proxima_nova_semiBold';
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38px;
+  }
+  .tab_title_small_plus_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 30px;
+    line-height: 38px;
+  }
+  .tab_main_text_big_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+  }
+  .tab_title_small_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 26px;
+    line-height: 32px;
+  }
+  .tab_title_medium_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38px;
+  }
+  .tab_title_medium_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 32px;
+    line-height: 38px;
+  }
+  .tab_main_text_big_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 20px;
+    line-height: 26px;
+  }
+  .tab_main_text_big_semibold {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 20px;
+    line-height: 26px;
+  }
+  .tab_main_text_big_medium {
+    font-family: 'proxima_nova_medium';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 26px;
+  }
+  .tab_main_text_medium_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  /* Mobile Styles 480px < */
+  .mobile_Ingress {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .mobile_Title_Semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 40px;
+  }
+
+  .mobile_TitleMedium_Semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-size: 24px;
+    line-height: normal;
+    font-weight: 600;
+  }
+
+  .mobile_TitleSmall_Regular {
+    font-family: 'proxima_nova_regular';
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+  }
+  .mobile_TitleSmall_Regular_new {
+    font-family: 'proxima_nova_regular';
+    font-size: 20px;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .mobile_TitleMedium_Regular {
+    font-family: 'proxima_nova_regular';
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .mobile_TitleSmall_Semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-size: 20px;
+    font-weight: 600;
+    line-height: normal;
+  }
+  .mobile_title_small_Semibold_landingPageHero {
+    font-family: 'proxima_nova_semiBold';
+    font-size: 28px;
+    font-weight: 600;
+    line-height: normal;
+  }
+
+  .mobile_text_regular {
+    font-family: 'proxima_nova_regular';
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+  }
+
+  .mobile_Text_Semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-size: 16px;
+    font-weight: 600;
+    line-height: normal;
+  }
+  .mobile_main_text_big_regular {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .mobile_main_textLarge_semibold {
+    font-family: 'proxima_nova_semiBold';
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+  }
+
+  /* 
+    li {
+        font-family: 'proxima_nova_regular';
+        font-size: 14px;
+        line-height: 18px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    } */
+}
+/* //just checking */
+
+@font-face {
+  font-family: proxima_nova_regular;
+  src: url(../fonts/proxima_nova/proxima-novaRegular.woff2);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: proxima_nova_bold;
+  src: url(../fonts/proxima_nova/proxima-novaBold.woff2);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: proxima_nova_light;
+  src: url(../fonts/proxima_nova/proxima-novaLight.woff2);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: proxima_nova_medium;
+  src: url(../fonts/proxima_nova/proxima-novaMedium.woff2);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: proxima_nova_semiBold;
+  src: url(../fonts/proxima_nova/proxima-novaSemibold.woff2);
+  font-display: swap;
+}
+
+p {
+  font-size: 1.125rem;
+  line-height: 23.4px;
+  letter-spacing: 0.18px;
+}
+
+@media (max-width: 1025px) {
+  p {
+    font-size: 16px;
+  }
+}
+
+.groupContainer {
+  max-width: 1512px;
+  margin: 0 auto;
+  padding: 80px 27px 100px 100px;
+}
+
+.category-hr-payroll-solutions {
+  --hoverColor: #abe1fa;
+  --primaryGroupColor: #004f9e;
+  --groupIconColor: #27b0e5;
+  --primaryCategoryColor: #004f9e;
+  --textColor: #ffffff;
+}
+
+.category-hr-payroll-services {
+  --hoverColor: #d2885b3d;
+  --primaryGroupColor: #e65a25;
+  --groupIconColor: #e65a25;
+  --primaryCategoryColor: #e65a25;
+  --textColor: #ffffff;
+}
+
+.category-sap-products-services {
+  --hoverColor: #edeae6;
+  --primaryGroupColor: #58595b;
+  --groupIconColor: #58595b;
+  --primaryCategoryColor: #58595b;
+  --textColor: #ffffff;
+}
+
+.category-people-hub {
+  --hoverColor: #abe1fa;
+  --primaryGroupColor: #004f9e;
+  --groupIconColor: #27b0e5;
+  --primaryCategoryColor: #004f9e;
+  --textColor: #ffffff;
+}
+
+.category-corporate-sustainability,
+.category-investors {
+  --primaryCategoryColor: #f3fbff;
+  --textColor: #575756;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.overlay-wrapper::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 40;
+  pointer-events: none;
+}
+
+.hbspt-form .actions input[type='submit'] {
+  font-family: 'proxima-nova', Arial, sans-serif !important;
+  margin-top: 3.2rem;
+  border-radius: 17px;
+  padding: 8px 22px;
+  color: white;
+  background: rgba(96, 105, 108, 0.6);
+  font-weight: 400;
+  font-size: 16px;
+  border: none;
+}
+
+/* HubSpot Form Styles */
+form .hs-button.primary {
+  background-color: #e9580c;
+}
+.blog-left-cont p:empty {
+  min-height: 2px;
+}
+
+.custom-portable-text a {
+  color: #2563eb; /* Tailwind's blue-600 */
+  text-decoration: underline;
+}
+
+.custom-portable-text a:hover {
+  color: #1e40af; /* Tailwind's blue-800 */
+}
+.custom-portable-text p:empty {
+  min-height: 4px;
+}
+.custom-portable-text p {
+  margin-bottom: 1em;
+}
+.custom-feedback-form .hs-event_rating input[value='good'] {
+  background-image: url(https://25644022.fs1.hubspotusercontent-eu1.net/hubfs/25644022/ce_mail/good_c.svg) !important;
+}
+.custom-feedback-form .hs-event_rating input[value='neutral'] {
+  background-image: url(https://25644022.fs1.hubspotusercontent-eu1.net/hubfs/25644022/ce_mail/neutral_c.svg) !important;
+}
+.custom-feedback-form .hs-event_rating input[value='bad'] {
+  background-image: url(https://25644022.fs1.hubspotusercontent-eu1.net/hubfs/25644022/ce_mail/bad_c.svg) !important;
+}
+.custom-feedback-form .hs-event_rating input[value='good']:hover,
+.custom-feedback-form .hs-event_rating input[value='good']:checked {
+  background-color: #d1f0ff !important;
+}
+.custom-feedback-form .hs-event_rating input[value='neutral']:hover,
+.custom-feedback-form .hs-event_rating input[value='neutral']:checked {
+  background-color: #fff !important;
+}
+.custom-feedback-form .hs-event_rating input[value='bad']:hover,
+.custom-feedback-form .hs-event_rating input[value='bad']:checked {
+  background-color: #ffd6d6 !important;
+}
+
+.custom-feedback-form .hs-event_rating input[type='radio'] {
+  height: 90px !important;
+  width: 90px !important;
+  border-radius: 50% !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  border: none;
+  cursor: pointer;
+  margin: 0 5px !important;
+  font-size: 1.6rem;
+  color: #52585c;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 140%;
+  letter-spacing: 0.03em;
+  background-size: cover !important;
+}
+.custom-feedback-form .hs-event_rating input[type='radio'] + span {
+  display: none;
+}
+.custom-feedback-form ul[role='checkbox'] li.hs-form-radio {
+  display: inline-block !important;
+  margin-right: 10px !important;
+}
+.custom-feedback-form h5 {
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 16px;
+}
+#usercentrics-cmp-ui .main-wrapper > header > .links .uc-button-link {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1d3cb3;
+  text-decoration: underline;
+}
+.exclude-usercentrics-popup #usercentrics-cmp-ui {
+  display: none !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f3fbff;
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #18b2e8;
+  border-radius: 9999px;
+  border: 2px solid #f3fbff;
+}
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #18b2e8 #f3fbff;
+}
+.card-badge-events:empty {
+  display: none;
+}

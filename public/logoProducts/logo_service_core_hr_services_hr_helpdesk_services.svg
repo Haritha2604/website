@@ -1,0 +1,22 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servhrhelpdesk-1 {
+        fill: #e65a25;
+      }
+
+      .servhrhelpdesk-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <path class="servhrhelpdesk-2" d="M13.6,56.66h29.98s16.97,14.23,16.97,14.23l-1.83-14.23h5.27c6.48,0,11.74-5.25,11.74-11.74V15.12c0-6.48-5.25-11.74-11.74-11.74H13.6c-6.48,0-11.74,5.25-11.74,11.74v28.89c0,6.48,5.25,12.65,11.74,12.65Z"></path>
+  <g>
+    <line class="servhrhelpdesk-2" x1="38.74" y1="45.26" x2="38.74" y2="26.66"></line>
+    <circle class="servhrhelpdesk-1" cx="38.74" cy="17.41" r="2.4"></circle>
+  </g>
+</svg>

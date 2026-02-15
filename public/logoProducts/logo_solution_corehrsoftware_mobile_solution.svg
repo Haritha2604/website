@@ -1,0 +1,30 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .mobilesol-1 {
+        stroke-width: 3px;
+      }
+
+      .mobilesol-1, .mobilesol-2 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+      }
+
+      .mobilesol-3 {
+        fill: #22b1e6;
+      }
+
+      .mobilesol-2 {
+        stroke-width: 2.5px;
+      }
+    </style>
+  </defs>
+  <rect class="mobilesol-1" x="17.35" y="1.63" width="42.3" height="73.73" rx="6.9" ry="6.9"></rect>
+  <line class="mobilesol-1" x1="17.35" y1="10.43" x2="58.74" y2="10.43"></line>
+  <line class="mobilesol-1" x1="17.35" y1="65.77" x2="59.65" y2="65.77"></line>
+  <line class="mobilesol-2" x1="31.74" y1="6.01" x2="40.83" y2="6.01"></line>
+  <circle class="mobilesol-3" cx="44.43" cy="6.01" r="1.42"></circle>
+  <circle class="mobilesol-3" cx="38.5" cy="70.45" r="2.45"></circle>
+</svg>

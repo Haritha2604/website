@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="78" viewBox="0 0 84 78">
+  <defs>
+    <style>
+      .victory {
+        fill: none;
+        stroke: #e8580d;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 2.5px;
+      }
+    </style>
+  </defs>
+  <g id="victoryId" data-name="Layer 1">
+    <g>
+      <path class="victory" d="M49,29a7,7,0,1,1-7.09-6.95H42a7,7,0,0,1,7,7Z"></path>
+      <line class="victory" x1="60.37" y1="61.99" x2="23.63" y2="61.99"></line>
+      <path class="victory" d="M51.51,57.73l-.16-6.64C53,48.33,57,40.91,67.67,19.9a3.7,3.7,0,0,0-1.21-4.8,3.6,3.6,0,0,0-5.14,1.41c-3.89,7.66-8.09,15.85-11.31,22a3.2,3.2,0,0,1-2.84,1.72H36.87A3.21,3.21,0,0,1,34,38.49c-3.2-6.1-7.37-14.22-11.24-21.85a3.7,3.7,0,0,0-4.58-1.86,3.6,3.6,0,0,0-1.91,5C27.57,42,31.45,49.07,32.93,51.49l-.15,6.26"></path>
+    </g>
+  </g>
+</svg>

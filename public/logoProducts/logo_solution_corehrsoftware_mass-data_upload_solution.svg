@@ -1,0 +1,44 @@
+
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .docupload-1, .docupload-2 {
+        stroke-width: 2.5px;
+      }
+
+      .docupload-1, .docupload-2, .docupload-3 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+      }
+
+      .docupload-1, .docupload-3 {
+        stroke-linejoin: round;
+      }
+
+      .docupload-4 {
+        fill: #27b0e5;
+      }
+
+      .docupload-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .docupload-3 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <path class="docupload-4" d="M41.1,73.23H8c-.28,0-.54-.11-.74-.31-.2-.2-.31-.46-.3-.76V18.93h10.06c2.69,0,4.88-2.19,4.88-4.88V3.97H59.55c.58,0,1.05,.47,1.05,1.05v31.43c0,.86,.69,1.55,1.55,1.55s1.55-.69,1.55-1.55V5.02c0-2.29-1.86-4.15-4.15-4.15H20.5c-.05,0-.1-.03-.15-.03-.47,0-.88,.22-1.16,.55L4.31,16.28c-.14,.14-.26,.31-.33,.5-.08,.19-.12,.39-.12,.6v54.78c-.02,2.29,1.83,4.17,4.2,4.18H41.1c.86,0,1.55-.69,1.55-1.55s-.69-1.55-1.55-1.55ZM17.02,15.82h-7.87L18.79,6.17v7.88c0,.98-.8,1.78-1.78,1.78Z"></path>
+  <path class="docupload-4" d="M57.52,43.32c-9.1,0-16.51,7.41-16.51,16.51s7.41,16.51,16.51,16.51,16.51-7.41,16.51-16.51-7.41-16.51-16.51-16.51Zm0,29.91c-7.39,0-13.4-6.01-13.4-13.4s6.01-13.41,13.4-13.41,13.41,6.01,13.41,13.41-6.01,13.4-13.41,13.4Z"></path>
+  <line class="docupload-2" x1="15.48" y1="58.26" x2="36.68" y2="58.26"></line>
+  <line class="docupload-2" x1="15.48" y1="49.81" x2="40.25" y2="49.81"></line>
+  <g>
+    <line class="docupload-2" x1="22.12" y1="39.13" x2="48.88" y2="39.13"></line>
+    <polyline class="docupload-1" points="22.12 33.87 27.47 31.51 32.82 32.9 38.18 28.14 43.53 31.07 48.88 23.26"></polyline>
+    <line class="docupload-2" x1="22.12" y1="21.66" x2="22.12" y2="39.13"></line>
+  </g>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <polyline class="docupload-3" points="49.52 63.38 57.52 55.38 65.52 63.38"></polyline>
+  </g>
+</svg>

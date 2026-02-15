@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  nextjs-app:
+    tty: true
+    build:
+      context: . # Use the current directory as the build context
+      dockerfile: Dockerfile # Dockerfile to use
+    image: packages # Tags the built image as 'packages'
+    container_name: nextjs-app-container
+    ports:
+      - '3001:3000' # Maps port 3001 on the host to port 3000 in the container
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - .:/app # Mount the current directory to the app directory in the container
+      - /app/node_modules # Create an anonymous volume to prevent overwriting node_modules
+    command: sh -c "npm ci && npm run build && npm run start" # Install, build, and start the app

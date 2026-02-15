@@ -1,0 +1,32 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .eplayslip-1 {
+        stroke-miterlimit: 10;
+      }
+
+      .eplayslip-1, .eplayslip-2 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+
+      .eplayslip-2 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="eplayslip-2" d="M4.59,61.27h60.14c1.68,0,3.04-.85,3.04-1.89h0V10.62c0-1.04-1.36-1.89-3.04-1.89H18.94L1.49,19.59V59.36c-.01,1.04,1.34,1.9,3.02,1.9,.03,0,.05,0,.08,0Z"></path>
+    <path class="eplayslip-2" d="M20.55,9.94v8.47c0,1.33-1.88,2.41-4.19,2.41H1.75"></path>
+    <g>
+      <g>
+        <line class="eplayslip-1" x1="44.3" y1="35.36" x2="23.8" y2="35.36"></line>
+        <line class="eplayslip-1" x1="41.52" y1="42.62" x2="21.02" y2="42.62"></line>
+      </g>
+      <path class="eplayslip-1" d="M47.02,48.82c-1.86,1.29-4.19,2.01-6.61,2.03-3.34-.06-6.47-1.39-8.51-3.61-2.33-2.48-3.58-5.56-3.52-8.72-.05-3.16,1.19-6.23,3.52-8.71,2.03-2.23,5.16-3.56,8.51-3.61,2.38,.01,4.68,.71,6.53,1.96"></path>
+    </g>
+  </g>
+  <path class="eplayslip-2" d="M8.8,61.27v4c-.01,1.03,1.35,1.87,3.04,1.88,.03,0,.05,0,.08,0h60.55c1.69,0,3.06-.83,3.06-1.86h0V17.24c0-1.03-1.37-1.86-3.06-1.86h-4.7"></path>
+</svg>

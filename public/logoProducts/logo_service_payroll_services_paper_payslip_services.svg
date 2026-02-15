@@ -1,0 +1,37 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servpaperpayslip-1 {
+        stroke-width: 2.5px;
+      }
+
+      .servpaperpayslip-1, .servpaperpayslip-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .servpaperpayslip-2 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g>
+    <line class="servpaperpayslip-1" x1="39.23" y1="32.23" x2="59.31" y2="32.23"></line>
+    <line class="servpaperpayslip-1" x1="38.65" y1="16.16" x2="58.73" y2="16.16"></line>
+    <polyline class="servpaperpayslip-1" points="17.26 14.66 21.63 19.03 29.37 11.29"></polyline>
+    <rect class="servpaperpayslip-2" x="10.57" y="1.8" width="55.87" height="73.41" rx="2.82" ry="2.82"></rect>
+    <g>
+      <line class="servpaperpayslip-1" x1="18.67" y1="27.59" x2="27.96" y2="36.88"></line>
+      <line class="servpaperpayslip-1" x1="27.96" y1="27.59" x2="18.67" y2="36.88"></line>
+    </g>
+  </g>
+  <g>
+    <g>
+      <line class="servpaperpayslip-1" x1="43.42" y1="54.69" x2="29.61" y2="54.69"></line>
+      <line class="servpaperpayslip-1" x1="41.55" y1="59.39" x2="27.74" y2="59.39"></line>
+    </g>
+    <path class="servpaperpayslip-1" d="M45.26,64.26c-1.25,1.04-2.82,1.61-4.45,1.62-2.25-.05-4.36-1.11-5.73-2.9-1.57-1.99-2.41-4.46-2.37-6.99-.04-2.53,.8-5,2.37-6.99,1.37-1.79,3.48-2.85,5.73-2.9,1.6,.01,3.16,.57,4.4,1.58"></path>
+  </g>
+</svg>

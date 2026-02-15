@@ -1,0 +1,59 @@
+/* Base Tailwind imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  * {
+    @apply m-0 p-0;
+    box-sizing: border-box;
+    font-family: 'proxima_nova_regular';
+    @apply text-main_text;
+  }
+}
+
+/* Font faces */
+@font-face {
+  font-family: 'proxima_nova_regular';
+  src: url('/fonts/proxima_nova/proxima-novaRegular.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'proxima_nova_bold';
+  src: url('/fonts/proxima_nova/proxima-novaBold.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* ... other font faces ... */
+
+/* Custom components */
+@layer components {
+  .submenuContainer {
+    @apply absolute left-[510px] top-[90px] z-10 flex w-full gap-[32px] border-[1px] bg-white px-[43px] py-[41px] shadow-sm;
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .title {
+    font-family: 'proxima_nova_regular';
+    font-style: normal;
+    font-size: 48px;
+    line-height: 58px;
+    font-weight: 600;
+  }
+  /* ... other utility classes ... */
+}
+
+/* Category styles */
+.category-hr-payroll-solutions {
+  --hoverColor: #abe1fa;
+  --primaryGroupColor: #004f9e;
+  --groupIconColor: #27b0e5;
+  --primaryCategoryColor: #004f9e;
+  --textColor: #ffffff;
+}
+
+/* ... other category styles ... */

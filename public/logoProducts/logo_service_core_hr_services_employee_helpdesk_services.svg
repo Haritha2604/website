@@ -1,0 +1,23 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servemployee-1 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <path class="servemployee-1" d="M13.31,58.02h29.98s16.97,14.23,16.97,14.23l-1.83-14.23h5.27c6.48,0,11.74-5.25,11.74-11.74V16.48c0-6.48-5.25-11.74-11.74-11.74H13.31c-6.48,0-11.74,5.25-11.74,11.74v28.89c0,6.48,5.25,12.65,11.74,12.65Z"></path>
+  <g>
+    <path class="servemployee-1" d="M50.65,42.22v-7.91c0-3.35-2.69-5.96-6.04-5.96h-12.24c-3.35,0-6.04,2.69-6.04,5.96v7.83"></path>
+    <g>
+      <line class="servemployee-1" x1="44.38" y1="42.13" x2="44.22" y2="35.37"></line>
+      <line class="servemployee-1" x1="32.77" y1="35.37" x2="32.61" y2="42.13"></line>
+    </g>
+    <path class="servemployee-1" d="M44.04,17.64c0,3.1-2.45,5.55-5.47,5.63-3.02,.08-5.55-2.45-5.63-5.47,0-3.1,2.45-5.55,5.47-5.63h.08c3.1,0,5.55,2.45,5.55,5.47Z"></path>
+    <path class="servemployee-1" d="M53.02,48.46H23.97"></path>
+  </g>
+</svg>

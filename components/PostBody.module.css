@@ -1,0 +1,68 @@
+.portableText {
+  @apply text-lg leading-relaxed;
+}
+
+.portableText p,
+.portableText ul,
+.portableText ol,
+.portableText blockquote {
+  @apply mb-[20px] mt-[6px];
+}
+
+.portableText a {
+  @apply text-dark_blue;
+  font-size: 18px;
+}
+
+.portableText a:hover {
+  @apply text-blue-800;
+  font-size: 18px;
+  font-family: 'proxima_nova_semiBold';
+}
+
+.portableText p {
+  font-family: 'proxima_nova_regular';
+  font-style: normal;
+  font-size: 18px;
+  line-height: 23.4px;
+}
+
+@media (max-width: 1025px) {
+  .portableText p {
+    font-size: 16px;
+  }
+}
+
+.portableText blockquote {
+  font-family: 'proxima_nova_regular';
+  font-style: normal;
+  font-size: 24px;
+}
+
+.portableText ol li::marker {
+  color: #e9580c;
+  font-weight: 600;
+}
+.portableText ol li {
+  padding-left: 20px;
+  padding-bottom: 18px;
+}
+
+.portableText ul li {
+  padding-left: 20px;
+  padding-bottom: 18px;
+}
+
+.portableText li {
+  font-family: 'proxima_nova_regular';
+  font-style: normal;
+  font-size: 18px;
+  letter-spacing: 0.18px;
+  line-height: 1.5rem;
+}
+
+@media (max-width: 1025px) {
+  .portableText > li {
+    font-size: 16px;
+  }
+}

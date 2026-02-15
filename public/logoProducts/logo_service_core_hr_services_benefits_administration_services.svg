@@ -1,0 +1,29 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servbeneadm-1 {
+        stroke-miterlimit: 10;
+      }
+
+      .servbeneadm-1, .servbeneadm-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+
+      .servbeneadm-2 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="servbeneadm-1" d="M71.75,38.47v31.16c0,1.57-1.26,2.84-2.83,2.85H8.07c-1.56,0-2.82-1.28-2.82-2.84,0,0,0,0,0,0v-31.22"></path>
+      <path class="servbeneadm-1" d="M43.27,38.44h28.87c1.7,0,3.08-1.39,3.08-3.09h0v-5.76c0-1.7-1.37-3.09-3.08-3.09H4.84c-1.7,.01-3.07,1.39-3.07,3.09v5.76c0,1.7,1.37,3.08,3.07,3.09h28.91"></path>
+      <rect class="servbeneadm-2" x="33.74" y="26.49" width="9.5" height="45.97"></rect>
+      <path class="servbeneadm-1" d="M31.81,6.19c6.64,5.06,6.64,15.31,6.64,15.31-18.45,0-18.14-12.51-15.7-15.09,2.44-2.58,6.24-2.36,9.06-.21Z"></path>
+      <path class="servbeneadm-2" d="M45.07,6.19c-6.64,5.06-6.64,15.31-6.64,15.31,18.45,0,18.14-12.51,15.7-15.09s-6.23-2.36-9.06-.21Z"></path>
+    </g>
+  </g>
+</svg>

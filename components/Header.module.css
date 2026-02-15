@@ -1,0 +1,3 @@
+.portableText a {
+  @apply hover:text-success underline transition-colors duration-200;
+}

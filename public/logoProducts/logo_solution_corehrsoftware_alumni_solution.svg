@@ -1,0 +1,37 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .alumnisol-1 {
+        stroke: #25b0e6;
+        stroke-miterlimit: 10;
+      }
+
+      .alumnisol-1, .alumnisol-2 {
+        stroke-width: 3px;
+      }
+
+      .alumnisol-1, .alumnisol-2, .alumnisol-3 {
+        fill: none;
+        stroke-linecap: round;
+      }
+
+      .alumnisol-2, .alumnisol-3 {
+        stroke: #24b1e6;
+        stroke-linejoin: round;
+      }
+
+      .alumnisol-3 {
+        stroke-width: 2.5px;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="alumnisol-2" d="M41.08,69.97h-15.94c-.76,0-1.34-.57-1.34-1.34V30c0-.76,.57-1.34,1.34-1.34h30.42c.76,0,1.34,.57,1.34,1.34v38.63c0,.76-.57,1.34-1.34,1.34h-4.72"></path>
+    <line class="alumnisol-3" x1="35.96" y1="41.71" x2="45.32" y2="41.71"></line>
+    <line class="alumnisol-3" x1="31.12" y1="47.45" x2="50.22" y2="47.45"></line>
+    <line class="alumnisol-3" x1="34.43" y1="53.23" x2="46.84" y2="53.23"></line>
+    <polyline class="alumnisol-3" points="50.22 66.85 50.22 75.57 45.95 72.58 41.69 75.57 41.69 66.85"></polyline>
+    <circle class="alumnisol-3" cx="45.95" cy="63.67" r="5.28"></circle>
+  </g>
+  <path class="alumnisol-1" d="M68.91,47.75c6.15-2.42,9.13-9.41,6.71-15.56-1.77-4.47-6.06-7.46-10.9-7.55-.37,0-.65,0-1.03,.09,.65-1.86,1.03-3.82,1.03-5.87,.19-9.41-7.27-17.15-16.68-17.43-7.46-.19-14.17,4.57-16.5,11.65-1.96-1.3-4.29-2.05-6.62-2.05-6.52,.09-11.84,5.41-11.74,11.93h0c0,.56,0,1.12,.09,1.68-6.34,.28-11.37,5.59-11.37,11.93,0,5.59,4.1,11.28,8.95,11.65l1.96,.19"></path>
+</svg>

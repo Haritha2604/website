@@ -1,0 +1,38 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servexptracvel-1 {
+        stroke-width: 3px;
+      }
+
+      .servexptracvel-1, .servexptracvel-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+      }
+
+      .servexptracvel-2 {
+        stroke-width: 2.5px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="servexptracvel-1" x="1.54" y="20.45" width="73.91" height="49.46" rx="2.05" ry="2.05"></rect>
+    <path class="servexptracvel-1" d="M26.92,15.49v-5.93c0-1.36,1.09-2.46,2.45-2.47h0s18.26,0,18.26,0c1.36,0,2.45,1.11,2.45,2.47h0v5.93"></path>
+  </g>
+  <g>
+    <line class="servexptracvel-2" x1="30.7" y1="37.21" x2="30.7" y2="38.27"></line>
+    <line class="servexptracvel-2" x1="38.21" y1="53.24" x2="38.21" y2="54.5"></line>
+    <line class="servexptracvel-2" x1="45.72" y1="37.21" x2="45.72" y2="39.95"></line>
+    <g>
+      <line class="servexptracvel-2" x1="30.7" y1="44.45" x2="30.7" y2="54.5"></line>
+      <line class="servexptracvel-2" x1="38.21" y1="37.21" x2="38.21" y2="47.18"></line>
+      <line class="servexptracvel-2" x1="45.72" y1="45.86" x2="45.72" y2="54.5"></line>
+      <circle class="servexptracvel-2" cx="30.7" cy="41.2" r="2.57"></circle>
+      <circle class="servexptracvel-2" cx="38.21" cy="50.15" r="2.57"></circle>
+      <circle class="servexptracvel-2" cx="45.72" cy="42.77" r="2.57"></circle>
+      <rect class="servexptracvel-2" x="23.71" y="31.88" width="29.58" height="27.97" rx="2.07" ry="2.07"></rect>
+    </g>
+  </g>
+</svg>

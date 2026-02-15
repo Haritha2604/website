@@ -1,0 +1,19 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .sucessiondevp-1 {
+        fill: none;
+        stroke: #22b1e6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <rect class="sucessiondevp-1" x="1.74" y="59.8" width="18.32" height="15.2"></rect>
+  <rect class="sucessiondevp-1" x="20.06" y="44.81" width="18.32" height="30.19"></rect>
+  <rect class="sucessiondevp-1" x="38.37" y="27.19" width="18.32" height="47.81"></rect>
+  <rect class="sucessiondevp-1" x="56.69" y="2.49" width="18.32" height="72.51"></rect>
+  <line class="sucessiondevp-1" x1="7.2" y1="40.23" x2="40.07" y2="7.44"></line>
+  <polyline class="sucessiondevp-1" points="32.38 7.22 40.07 7.44 39.86 15.93"></polyline>
+</svg>

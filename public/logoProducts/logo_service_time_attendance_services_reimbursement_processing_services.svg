@@ -1,0 +1,22 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servtimeattser-1 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <polyline class="servtimeattser-1" points="2.34 36.61 6.34 42.31 10.94 37.11"></polyline>
+  <path class="servtimeattser-1" d="M6.64,38.5C6.64,19.71,21.86,4.49,40.65,4.49s34.01,15.23,34.01,34.01-15.23,34.01-34.01,34.01c-5.53,0-10.75-1.32-15.36-3.66-1.96-.99-3.8-2.17-5.52-3.5"></path>
+  <g>
+    <g>
+      <line class="servtimeattser-1" x1="45.71" y1="35.29" x2="24.35" y2="35.29"></line>
+      <line class="servtimeattser-1" x1="42.81" y1="43.17" x2="21.46" y2="43.17"></line>
+    </g>
+    <path class="servtimeattser-1" d="M50.52,49.37c-2.12,2.77-5.37,4.42-8.86,4.5-3.49-.08-6.75-1.73-8.87-4.5-4.89-6.42-4.89-15.32,0-21.74,2.12-2.77,5.38-4.43,8.87-4.5,3.48,.07,6.74,1.73,8.86,4.5"></path>
+  </g>
+</svg>

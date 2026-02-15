@@ -1,0 +1,40 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servstatusreport-1 {
+        stroke-width: 2.5px;
+      }
+
+      .servstatusreport-1, .servstatusreport-2 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .servstatusreport-3 {
+        fill: #e65a25;
+      }
+
+      .servstatusreport-2 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="servstatusreport-2" d="M13.95,75.5H63.09c1.37,0,2.48-1.19,2.48-2.66h0V4.19c0-1.47-1.11-2.66-2.48-2.66H25.68l-14.26,15.29v56c-.01,1.47,1.09,2.67,2.46,2.68,.02,0,.04,0,.07,0Z"></path>
+      <path class="servstatusreport-2" d="M25.68,1.5V13.42c0,1.88-1.42,3.4-3.17,3.4H11.42"></path>
+    </g>
+  </g>
+  <line class="servstatusreport-2" x1="22.11" y1="56.52" x2="54.89" y2="56.52"></line>
+  <line class="servstatusreport-1" x1="23.44" y1="56.52" x2="23.44" y2="37"></line>
+  <line class="servstatusreport-1" x1="29.56" y1="56.52" x2="29.56" y2="38.38"></line>
+  <line class="servstatusreport-1" x1="36.06" y1="56.52" x2="36.06" y2="36.28"></line>
+  <line class="servstatusreport-1" x1="42.19" y1="56.52" x2="42.19" y2="37.51"></line>
+  <line class="servstatusreport-1" x1="48.69" y1="56.52" x2="48.69" y2="37"></line>
+  <line class="servstatusreport-1" x1="54.89" y1="56.52" x2="54.89" y2="36.28"></line>
+  <path class="servstatusreport-2" d="M56.52,36.28H20.5c-.4,.03-.74-.33-.76-.8-.02-.32,.12-.63,.36-.79l18-12.47c.25-.17,.56-.17,.81,0l18,12.47c.34,.24,.46,.76,.26,1.17-.13,.27-.38,.43-.64,.42Z"></path>
+  <rect class="servstatusreport-2" x="20.44" y="56.52" width="36.82" height="6.16"></rect>
+  <circle class="servstatusreport-3" cx="38.57" cy="30.57" r="2.5"></circle>
+</svg>

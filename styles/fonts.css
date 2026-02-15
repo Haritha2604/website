@@ -1,0 +1,89 @@
+/* Font definitions */
+@font-face {
+  font-family: 'proxima_nova_regular';
+  src: url('/fonts/proxima_nova/proxima-novaRegular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'proxima_nova_bold';
+  src: url('/fonts/proxima_nova/proxima-novaBold.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'proxima_nova_light';
+  src: url('/fonts/proxima_nova/proxima-novaLight.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'proxima_nova_medium';
+  src: url('/fonts/proxima_nova/proxima-novaMedium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'proxima_nova_semibold';
+  src: url('/fonts/proxima_nova/proxima-novaSemibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Default font for all text */
+body,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+blockquote,
+span,
+div {
+  font-family: 'proxima_nova_regular' !important;
+}
+
+/* Apply font to Sanity Studio editor */
+:root {
+  --font-family-base: 'proxima_nova_regular' !important;
+}
+
+/* Sanity Studio overrides - these are global so they work correctly */
+[data-ui='Text'] {
+  font-family: 'proxima_nova_regular' !important;
+}
+
+/* Slate editor overrides */
+[data-slate-editor] [data-slate-node='element'] {
+  font-family: 'proxima_nova_regular' !important;
+}
+
+.slate-editor [data-slate-node] {
+  font-family: 'proxima_nova_regular' !important;
+}
+
+[contenteditable='true'] {
+  font-family: 'proxima_nova_regular' !important;
+}
+
+/* Force font on all rich text elements */
+.sanity-portable-text-editor,
+.sanity-portable-text-editor *,
+[data-slate-editor],
+[data-slate-editor] *,
+.portable-text,
+.portable-text * {
+  font-family: 'proxima_nova_regular' !important;
+}

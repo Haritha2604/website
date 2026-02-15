@@ -1,0 +1,19 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .servorgstr-1 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <rect class="servorgstr-1" x="21.64" y="5.97" width="34.3" height="18.62"></rect>
+  <rect class="servorgstr-1" x="29.19" y="45.89" width="18.62" height="18.62"></rect>
+  <rect class="servorgstr-1" x="1.77" y="45.89" width="18.62" height="18.62"></rect>
+  <rect class="servorgstr-1" x="56.61" y="45.89" width="18.62" height="18.62"></rect>
+  <line class="servorgstr-1" x1="38.79" y1="24.59" x2="38.79" y2="45.89"></line>
+  <path class="servorgstr-1" d="M65.92,45.89v-7.45c0-1.77-1.43-3.2-3.2-3.2H14.28c-1.77,0-3.2,1.43-3.2,3.2v7.45"></path>
+</svg>

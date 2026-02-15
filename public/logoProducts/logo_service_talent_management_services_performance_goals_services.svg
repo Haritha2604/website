@@ -1,0 +1,18 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 77">
+  <defs>
+    <style>
+      .talentmngserper-1 {
+        fill: none;
+        stroke: #e65a25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <polygon class="talentmngserper-1" points="65.7 19.84 38.5 29.58 11.3 19.84 11.3 1.51 65.7 1.51 65.7 19.84"></polygon>
+  <line class="talentmngserper-1" x1="23.36" y1="1.51" x2="23.36" y2="24.16"></line>
+  <line class="talentmngserper-1" x1="53.64" y1="1.51" x2="53.64" y2="24.16"></line>
+  <circle class="talentmngserper-1" cx="38.5" cy="52.54" r="22.95"></circle>
+  <polygon class="talentmngserper-1" points="38.5 40.98 42.26 48.59 50.66 49.81 44.58 55.73 46.01 64.1 38.5 60.15 30.99 64.1 32.42 55.73 26.34 49.81 34.74 48.59 38.5 40.98"></polygon>
+</svg>
